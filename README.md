@@ -122,3 +122,24 @@ The dataset is stored separately from the source code. Refer to the dataset's li
 ## License
 
 See the `LICENSE` file for project licensing information. Dataset licensing is separate.
+
+
+## Project Screenshots
+
+### Dashboard Homepage
+![Dashboard Homepage](screenshots/dashboard_homepage.png)
+
+### Correct Prediction
+![Correct Prediction](screenshots/correct_prediction.png)
+
+### Incorrect Prediction
+![Incorrect Prediction](screenshots/incorrect_prediction.png)
+
+### Grad-CAM Heatmap
+![Grad-CAM Heatmap](screenshots/gradcam_heatmap.png)
+
+### FastAPI Swagger Documentation
+![FastAPI Swagger](screenshots/fastapi_swagger.png)
+
+
+
