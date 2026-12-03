@@ -1,0 +1,31 @@
+project:
+  name: "Disaster Intelligence System"
+  version: "1.0.0"
+  description: "AI-based disaster damage assessment system"
+
+data:
+  raw_dir: "D:/Disaster-Intelligence-Data/raw"
+  processed_dir: "D:/Disaster-Intelligence-Data/processed"
+  sample_dir: "D:/Disaster-Intelligence-Data/sample"
+
+model:
+  architecture: "ResNet18"
+  num_classes: 4
+  class_names:
+    - "No Damage"
+    - "Minor Damage"
+    - "Major Damage"
+    - "Destroyed"
+
+training:
+  batch_size: 16
+  epochs: 20
+  learning_rate: 0.001
+  random_seed: 42
+
+evaluation:
+  metrics:
+    - accuracy
+    - precision
+    - recall
+    - f1_score
